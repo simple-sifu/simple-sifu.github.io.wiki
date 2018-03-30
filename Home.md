@@ -10,7 +10,8 @@ Feb - Sept, One lender.
 get new data predict probability to book. There will be multiple reasons.
 
 
-Logistic Regression - mathematical model
+# Logistic Regression - mathematical model
+Logit Function
 * probability that belongs to class '1'
 * dependent variable - Binary
 * independent variables - Numeric
