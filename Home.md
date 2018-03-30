@@ -51,11 +51,11 @@ Train a new model, which features change the 10 curves the most.
 
 True Positive vs False Negative
 
-Actual    Predicted
-1           0
-0           0
-1           1
-0           1
-1           1
----------------
-       5
+    Actual    Predicted
+    1           0
+    0           0
+    1           1
+    0           1
+    1           1
+    ---------------
+    5
